@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Show de Rock Local",
+    "date": "Hoje 20:00",
+    "location": "Praça Central",
+    "imageUrl": "https://picsum.photos/800/400?1",
+    "description": "Bandas locais tocando clássicos do rock ao vivo.",
+    "lat": -27.18,
+    "lng": -51.51
+  },
+  {
+    "id": "2",
+    "name": "Feira de Arte",
+    "date": "Amanhã 10:00",
+    "location": "Centro de Eventos",
+    "imageUrl": "https://picsum.photos/800/400?2",
+    "description": "Artesanato e expositores regionais.",
+    "lat": -27.175,
+    "lng": -51.49
+  },
+  {
+    "id": "3",
+    "name": "Jogos no Parque",
+    "date": "Fim de semana",
+    "location": "Parque Municipal",
+    "imageUrl": "https://picsum.photos/800/400?3",
+    "description": "Esportes e atividades para toda a família.",
+    "lat": -27.185,
+    "lng": -51.5
+  }
+]

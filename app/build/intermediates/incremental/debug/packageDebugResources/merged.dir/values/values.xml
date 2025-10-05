@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="ic_launcher_background">#FF6F00</color>
+    <color name="primary">#FF6F00</color>
+    <color name="secondary">#00BCD4</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">DescubraAí</string>
+    <string name="email">E-mail</string>
+    <string name="login">Entrar</string>
+    <string name="no_saved_events">Você não tem eventos salvos para o futuro.</string>
+    <string name="password">Senha</string>
+    <string name="save_event">SALVAR EVENTO</string>
+    <string name="signup">Cadastre-se</string>
+    <style name="Theme.App" parent="Theme.Material3.Light.NoActionBar"/>
+</resources>

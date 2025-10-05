@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.carlos.descubraai.app-mergeDebugResources-46:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\carlo\\.gradle\\caches\\transforms-4\\20341d43f146a7577c55e0ebd0909cb9\\transformed\\appcompat-1.7.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

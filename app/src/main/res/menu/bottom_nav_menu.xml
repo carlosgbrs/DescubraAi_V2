@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/homeFragment" android:title="Home" android:icon="@android:drawable/ic_menu_today"/>
+    <item android:id="@+id/mapFragment" android:title="Mapa" android:icon="@android:drawable/ic_menu_mapmode"/>
+    <item android:id="@+id/savedFragment" android:title="Salvos" android:icon="@android:drawable/ic_menu_save"/>
+    <item android:id="@+id/profileFragment" android:title="Perfil" android:icon="@android:drawable/ic_menu_myplaces"/>
+</menu>

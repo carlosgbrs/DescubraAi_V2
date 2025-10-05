@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.carlos.descubraai.app-mergeDebugResources-47:/layout/item_event_card.xml",
+        "source": "com.carlos.descubraai.app-main-50:/layout/item_event_card.xml"
+    },
+    {
+        "merged": "com.carlos.descubraai.app-mergeDebugResources-47:/layout/fragment_map.xml",
+        "source": "com.carlos.descubraai.app-main-50:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.carlos.descubraai.app-mergeDebugResources-47:/layout/fragment_event_detail.xml",
+        "source": "com.carlos.descubraai.app-main-50:/layout/fragment_event_detail.xml"
+    },
+    {
+        "merged": "com.carlos.descubraai.app-mergeDebugResources-47:/layout/activity_main.xml",
+        "source": "com.carlos.descubraai.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.carlos.descubraai.app-mergeDebugResources-47:/layout/fragment_saved.xml",
+        "source": "com.carlos.descubraai.app-main-50:/layout/fragment_saved.xml"
+    },
+    {
+        "merged": "com.carlos.descubraai.app-mergeDebugResources-47:/layout/fragment_home.xml",
+        "source": "com.carlos.descubraai.app-main-50:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.carlos.descubraai.app-mergeDebugResources-47:/layout/fragment_profile.xml",
+        "source": "com.carlos.descubraai.app-main-50:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.carlos.descubraai.app-mergeDebugResources-47:/layout/activity_login.xml",
+        "source": "com.carlos.descubraai.app-main-50:/layout/activity_login.xml"
+    }
+]

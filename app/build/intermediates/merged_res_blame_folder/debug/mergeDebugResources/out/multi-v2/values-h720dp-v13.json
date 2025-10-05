@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.carlos.descubraai.app-mergeDebugResources-46:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\carlo\\.gradle\\caches\\transforms-4\\20341d43f146a7577c55e0ebd0909cb9\\transformed\\appcompat-1.7.0\\res\\values-h720dp-v13\\values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}

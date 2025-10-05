@@ -1,0 +1,25 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+        <TextView
+            android:id="@+id/tvHintTap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Toque na localização desejada para cadastrar um evento"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="12dp"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:background="#88000000"
+            android:textColor="#FFFFFF"/>
+</FrameLayout>
+
